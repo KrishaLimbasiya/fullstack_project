@@ -1,0 +1,103 @@
+<div class="w-auto h-65vh bg-cover bg-center bg-no-repeat d google">
+  <br />
+  <div class="container p-5 submit">
+    <h1 class="title-main">SUBMIT YOUR PROBLEMS HERE</h1>
+
+    <div class="row p-2">
+      <div class="col-md-4 bg-white rounded p-3 min-box">
+        <p class="intro-para">
+          Help us build a better city by reporting problems like potholes,
+          water issues, electricity cuts, or public safety concerns.
+          It only takes a minute.
+        </p>
+
+        <button
+          type="submit"
+          class="btn btn-outline home-btn"
+          routerLink="/home"
+        >
+          Home
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<hr color="black" class="container" />
+
+<div class="container mt-4 p-4">
+  <div class="row">
+    <div class="col-5 formc">
+      <br />
+
+      <h2 class="form-title">Report Problems</h2>
+      <p class="form-subtitle">
+        Report an issue or suggest an improvement for your city
+      </p>
+
+      <hr class="form-divider" />
+
+      <form
+        method="POST"
+        enctype="multipart/form-data"
+        (ngsubmit)="handleSubmit()"
+      >
+        <label>Name:</label>
+        <input type="text" class="input f" required />
+
+        <label>Mobile No.:</label>
+        <input type="text" class="input f" required />
+
+        <label>Address:</label>
+        <input type="text" class="input f" required />
+
+        <label>Issue Date:</label>
+        <input type="date" class="input f" required />
+
+        <label>Title:</label>
+        <input type="text" class="input f" required />
+
+        <label>Description:</label>
+        <textarea rows="4" class="input f" required></textarea>
+
+        <label>Category:</label>
+        <select class="input f" required>
+          <option>Select category</option>
+          <option>Road Issue</option>
+          <option>Water Supply</option>
+        </select>
+
+        <label>Pin Code:</label>
+        <input type="text" class="input f" required />
+
+        <label>Area:</label>
+        <input type="text" class="input f" required />
+
+        <label>Image:</label>
+        <input type="file" class="input f" required />
+
+        <div class="form-btns">
+          <button type="reset" class="btn reset-btn">Reset</button>
+          <button type="submit" class="btn submit-btn">
+            Submit Problem
+          </button>
+        </div>
+
+        <footer class="form-footer">
+          © 2025 CitySeva. All rights reserved.
+        </footer>
+      </form>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="col-7">
+      <div class="issue-card pothole"></div>
+      <div class="issue-card waterdi"></div>
+      <div class="issue-card street"></div>
+      <div class="issue-card garbage"></div>
+      <div class="issue-card parking"></div>
+      <div class="issue-card tree"></div>
+      <div class="issue-card animal"></div>
+    </div>
+  </div>
+</div>

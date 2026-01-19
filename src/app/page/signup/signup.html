@@ -1,0 +1,63 @@
+<main>
+  <div class="full">
+    <div class="left">
+      <div class="item">
+        <form class="form" (ngSubmit)="handleSubmit()">
+          <div class="items">
+            <div class="hero">
+              <h4>Create your account</h4>
+            </div>
+            <div class="content">
+              <label for="username">Name</label><br />
+              <input type="text" id="username" placeholder="Enter Username" [value]="name" (change)="setName($event)" required/><br />
+
+              <label for="email">Email</label><br />
+              <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+                [value]="email"
+                (change)="setEmail($event)"
+                required
+              /><br />
+
+              <label for="password">Password</label><br/>
+              <input
+                type="password"
+                id="password"
+                placeholder="Enter Password"
+                [value]="password"
+                (change)="setPassword($event)"
+                required
+              /><br />
+
+              <label for="cpass">Confirm Password</label><br/>
+              <input
+                type="password"
+                id="cpass"
+                placeholder="Confirm Password"
+                [value]="cpass"
+                (change)="setCpass($event)"
+                required
+              /><br />
+
+              <button type="submit" id="buttons">Sign Up</button>
+
+              <div class='signinlink'>
+                <p>Already have an account? <span [ngStyle]="{'color': 'blue', 'cursor': 'pointer'}" routerLink="/">Sign in</span></p>
+              </div>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <div class="right">
+      <div class="itemm">
+        <h1>Create Your Account !</h1>
+        <h3>Sign in if you already have an account</h3>
+        <button type="button" id="cfssb" routerLink="/">Sign in</button>
+      </div>
+    </div>
+  </div>
+</main>

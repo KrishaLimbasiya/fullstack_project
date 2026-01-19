@@ -1,0 +1,138 @@
+#container {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  margin-top: 1.5%;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(79, 100, 128);
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+
+
+.form-main {
+  display: flex;
+  flex-wrap: wrap; /* allows stacking on smaller screens */
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  box-shadow: 3px 4px 80px rgba(128, 130, 132, 0.6);
+  border-radius: 10px;
+  width: 100%;
+  max-width: 1200px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.form, .form-right {
+  flex: 1 1 45%; /* each takes ~half width but shrinks if needed */
+  min-width: 300px;
+  max-width: 500px;
+  height: 100vh;
+  margin: 10px;
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+
+.form {
+  background-color: white;
+  box-shadow: 3px 4px 12px rgba(232, 224, 224, 0.6);
+  padding: 20px;
+
+}
+
+.form-right {
+  background-size: cover;
+  background-image: url('/pics/Bodypic.jpg');
+  background-color: #5e9ffdc2;
+  background-blend-mode: color;
+  box-shadow: 3px 4px 12px rgba(0, 0, 0, 0.6);
+  position: relative;
+}
+
+/* Typography */
+.h1f {
+  text-align: center;
+  color: rgb(64, 103, 118);
+}
+
+.h2 {
+  color: rgb(61, 80, 104);
+  margin-left: 10%;
+  margin-top: 15vh;
+}
+
+.h3, .ul {
+  color: white;
+  margin-left: 10%;
+}
+
+.p {
+  color: white;
+  margin-left: 10%;
+}
+
+.i {
+  color: white;
+}
+
+.h5f {
+  text-align: center;
+  color: rgb(62, 70, 81);
+}
+
+/* Inputs */
+.inputf, .textarea, .buttonf {
+  display: block;
+  width: 85%;
+  margin: 10px auto;
+  border-radius: 10px;
+  border: none;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.inputf, .textarea{
+  background-color: rgb(246, 249, 249);
+}
+
+.textarea {
+  min-height: 120px;
+}
+
+.buttonf {
+  background-color: rgb(79, 100, 128);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.buttonf:hover {
+  background-color: rgb(60, 80, 110);
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .form-main {
+    flex-direction: column;
+  }
+  .form, .form-right {
+    width: 90%;
+    max-width: 600px;
+  }
+}
+
+@media (max-width: 600px) {
+  .h1f, .h2, .h5f {
+    margin-left: 0;
+    text-align: center;
+  }
+  .h3, .p {
+    margin-left: 5%;
+    margin-right: 5%;
+    text-align:center;
+}
+}

@@ -1,0 +1,215 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.firstnav a {
+  color: white;
+  text-decoration: none;
+}
+
+.drop {
+  transform: translateX(-100%);
+}
+
+li a {
+  color: white;
+  text-decoration: none;
+}
+
+.mr-2 {
+  margin-right: 0.7rem;
+}
+
+/* Top bar
+.firstnav {
+  display: flex;
+
+  background: #4e6688;
+  color: white;
+  padding: 0.1rem 1rem;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.9rem;
+} */
+
+.plain{
+  padding: 0.05rem 1rem;
+  background-color: white;
+}
+
+/* Navbar container */
+.navbar {
+  width: 100%;
+  height: 20px;
+  position: relative;
+  background: transparent;
+}
+
+/* Hamburger Button */
+.tbtn {
+  width: 30px;
+  height: 90%;
+  border: none;
+  cursor: pointer;
+  position: absolute;
+  top: 12px;
+  right: 20px;
+/* left: 45px; */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.tbtn .co {
+  background-color: #4e6688;
+  height: 4px;
+  border-radius: 2px;
+  width: 100%;
+}
+
+.first {
+  top: 0;
+}
+.second {
+  top: 50%;
+}
+.third {
+  top: 100%;
+}
+
+/* Slide Menu */
+.drop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 300px;
+  height: 100%;
+  background-color: #89a4cbd5;
+  transform: translateX(-100%);
+  padding: 1rem;
+  z-index: 1000;
+}
+
+.drop ul {
+  margin-top: 3rem;
+}
+
+.drop ul li {
+  list-style: none;
+  font-weight: bold;
+  font-size: 1.2rem;
+  font-family: "Patua One", serif;
+  margin: 1rem 0;
+}
+
+hr {
+  border: 0.5px solid white;
+}
+
+/* Close Button */
+.dbtn {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  background-color: white;
+  border: none;
+  padding: 5px;
+  cursor: pointer;
+  width: 30px;
+  height: 30px;
+}
+
+.dbtn .co {
+  position: absolute;
+  background-color: black;
+  height: 2px;
+  width: 70%;
+}
+
+.dfirst {
+  transform: rotate(45deg);
+  top: 14px;
+  left: 5px;
+}
+
+.dsecond {
+  transform: rotate(-45deg);
+  top: 14px;
+  left: 5px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .firstnav {
+    font-size: 0.8rem;
+    padding: 0.4rem;
+  }
+
+  .drop {
+    width: 200px;
+  }
+}
+
+@media (max-width: 480px) {
+  .firstnav {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .drop {
+    width: 200px;
+  }
+}
+
+
+
+.firstnav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #4e6688; /* nice blue background */
+  color: white;
+  /* padding: 5px 20px; */
+  padding: 0.1rem 1rem;
+
+  font-family: Arial, sans-serif;
+}
+
+.firstnav p {
+  margin: 0;
+  font-weight: bold;
+}
+
+.firstnav a {
+  color: white;
+  text-decoration: none;
+  margin-right: 20px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.firstnav a:hover {
+  text-decoration: underline;
+}
+
+.firstnav button {
+  background-color: #4e6688; /* orange button */
+  border: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+
+.firstnav button:hover {
+  background-color: #e68a00;
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}

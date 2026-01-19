@@ -1,0 +1,170 @@
+<div class="home">
+  <!-- <Fnav />
+  <Navbar /> -->
+  <div class="maincom">
+    <div class="input">
+      <div class="para">
+        <p class="mainp">Select Area to Register Complaints</p>
+        <br>
+        <p class="comp">track complaints & find government service</p>
+
+      </div>
+      <div class="select">
+        <!-- <FontAwesomeIcon icon={faMagnifyingGlass} class="icn" /> -->
+        <select id="select" name="cityselec" aria-placeholder="enter your area"
+          (change)="onCityChange($event)">
+          <option value></option>
+          <option value="AMROLI">Amroli</option>
+          <option value="KATARGAM">Katargam</option>
+          <option value="ADAJAN">Adajan</option>
+          <option value="UDHNA">Udhna</option>
+          <option value="PUNAG">Puna</option>
+          <option value="KAMREJ">Kamrej</option>
+          <option value="VESU">vesu</option>
+          <option value="SARTHANA">Sarthana</option>
+          <option value="SACHIN">Sachin</option>
+          <option value="PASODRA">Pasodra</option>
+          <option value="MOTA VARACHA">Mota Varacha</option>
+          <option value="NANA VARACHA">Nana Varacha</option>
+          <option value="Athwa">Athwa</option>
+          <option value="
+  DINDOLI">Dindoli</option>
+          <option value="other">other</option>
+
+        </select>
+      </div>
+      <div class="btns">
+        <button class="btn" type="submit" routerLink="/home/complain-form"> Complaint
+          Add</button>
+        <button class="btn" type="submit" (click)="emergency()">Emergency
+          Contact</button>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="title">
+    <h1>Recent Complaints</h1>
+    <p> track the latest complaints from citizen and their resolution status</p>
+  </div>
+  <div class="boxes">
+
+    <div class="box">
+
+      <!-- <img src={`http://localhost:5000/pics/${e.img}`} class="img"></img> -->
+
+      <div class="pro">
+        <!-- <h3> {e.title}</h3> -->
+      </div>
+
+      <div class="address-user">
+        <!-- <FontAwesomeIcon icon={faLocationDot} /> -->
+        <!-- <p>{e.address}</p> -->
+      </div>
+
+      <div class="address-user">
+        <!-- <FontAwesomeIcon icon={faUserLarge} /> -->
+        <!-- <p>{e.name}</p> -->
+      </div>
+
+      <div class="address-user">
+        <!-- <FontAwesomeIcon icon={faClock} /> -->
+        <!-- <p>{e.date}</p> -->
+      </div>
+      <div>
+        <!-- <button class="vbtn">view details </button> -->
+      </div>
+    </div>
+  </div>
+
+  <div class="complaint-wrapper">
+    <div class="complaint-container">
+
+      <div class="info-box">
+        <strong class="info-title">GOVERNMENT TAKE STEPS ✅</strong>
+        <ul>
+          <li>General public notices issues in our city and sends complaints to
+            the government.</li>
+          <li>They can report problems like road, drainage, streetlights and
+            others through our platform.</li>
+          <li>Every complaint is directly forwarded to the concerned
+            department.</li>
+          <li>Together, we can build a cleaner and safer Surat.</li>
+        </ul>
+      </div>
+
+      <h2 class="main-title">
+        Your <span class="white">Voice</span>, <span class="yellow">Our
+          Action</span>
+      </h2>
+      <p class="sub-title">
+        Report civic issues, track progress, and help build a better community.
+        Your complaints drive positive change in
+        public
+      </p>
+
+      <div class="action-row">
+        <button class="submit-btn">📨 Submit Complaint</button>
+
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-box blue">
+          <!-- <h3>📋{data.length}</h3> -->
+          <p>Total Complaints</p>
+        </div>
+        <div class="stat-box green">
+          <h3>✅ SMC</h3>
+          <p>Resolved By</p>
+        </div>
+        <div class="stat-box yellow">
+          <h3>⏱ 5.2</h3>
+          <p>Avg. Days</p>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h3>Citizen Seva</h3>
+        <p>Empowering citizens through transparent governance & efficient
+          complaint redressal.</p>
+      </div>
+
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li>Submit Complaint</li>
+          <li>Track Complaint</li>
+          <li>Help</li>
+          <li>User Guide</li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Services</h3>
+        <ul>
+          <li>Road & Transport</li>
+          <li>Drainage</li>
+          <li>Sanitation</li>
+          <li>Health</li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Contact Us</h3>
+        <p>📞 1800-123-4567</p>
+        <p>📧 citizenseva@gov.in</p>
+        <p>📍 Government Complex, New Delhi - 110001</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      © 2025 Citizen Seva. All rights reserved.
+    </div>
+  </footer>
+</div>

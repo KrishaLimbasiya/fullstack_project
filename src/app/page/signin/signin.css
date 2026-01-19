@@ -1,0 +1,180 @@
+img{
+  width: 100vh;
+  height: 100vh;
+  display:block;
+}
+
+.full{
+  background-color:  rgb(79, 100, 128);
+  display: flex;
+  padding: 5%;
+}
+
+.left{
+  height: 100vh;
+  width: 50%;
+  background-color: white;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.left .item{
+  margin: 80px 50px 80px 50px;
+}
+
+.left .hero{
+  color: rgb(79, 100, 128);
+  text-align: center;
+}
+
+h5{
+  margin-top: 5px;
+}
+
+form{
+  align-items: center;
+  border: 2px solid rgb(79, 100, 128);
+}
+
+form a{
+  float: right;
+  margin-right: 20px;
+  text-decoration: none;
+}
+
+form p{
+  text-align: center;
+}
+.items{
+  display: block;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+}
+
+input{
+  display: block;
+  background-color: #8888883c;
+  height: 50px;
+  width: 95%;
+  border-radius: 25px;
+  border: 1px solid transparent;
+  padding-left: 10px;
+
+}
+
+input:hover{
+  border: 1px solid rgb(79, 100, 128);
+}
+
+form label,form a,form p{
+  margin-left: 20px;
+  color: rgb(79, 100, 128);
+}
+
+form button{
+  height: 50px;
+  width: 80%;
+  margin: auto;
+  display: block;
+  border-radius: 20px;
+  border: none;
+  background-color: rgb(79, 100, 128);
+  color: white;
+  font-size: 1.3rem;
+}
+
+.right{
+  height: 100vh;
+  width: 50%;
+  background-color: rgb(79, 100, 128);
+  /* border: 2px solid white ; */
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.itemm{
+  height: 100vh;
+  display: block;
+  margin: 0 150px;
+  align-content: center;
+}
+
+.itemm h1{
+  color: white;
+  font-size: 80px;
+  margin: 0;
+}
+
+.itemm h3{
+  color: white;
+}
+
+.itemm .login{
+  height: 50px;
+  width: 30%;
+  border-radius: 20px;
+  border: none;
+  background-color: white;
+  color: rgb(79, 100, 128);
+  font-size: 1.3rem;
+}
+
+@media screen and (min-width: 320px) and (max-width: 426px){
+  .full{
+    flex-direction: column;
+
+  }
+
+  .left{
+    height: 87vh;
+    width: 100%;
+  }
+
+  .right{
+    width: 100%;
+  }
+
+  .left .item{
+    margin: 10px;
+  }
+
+  .itemm{
+    margin: 0 30px;
+  }
+
+  .itemm h1{
+    font-size: 50px;
+  }
+
+  .itemm .login{
+    width: 50%;
+  }
+}
+
+@media screen and (min-width: 768px) and (max-width: 1025px){
+  .left{
+    width: 50%;
+  }
+
+  .right{
+    width: 50%;
+  }
+
+
+  .left .item{
+    margin: 50px 20px;
+  }
+
+
+  .itemm{
+    margin: 0 30px;
+  }
+
+  .itemm h1{
+    font-size: 60px;
+  }
+
+  .itemm .login{
+    width: 50%;
+  }
+}
+

@@ -1,0 +1,37 @@
+<div>
+
+    <main>
+      <div class="full">
+        <div class="left">
+          <div class="item">
+            <form (ngSubmit)="handlesubmit()">
+
+              <div class="items">
+                <div class="hero">
+                <h1>Welcome Back</h1>
+                  <h4>SignIn to Continue !</h4>
+                  </div>
+                  <div class="content">
+                  <label for="email">Email</label><br />
+                  <input type="email" id="email" name="email"  placeholder="Enter email" (change)="setemail($event)" required/><br /><br />
+                  <label for="password">Password</label><br/>
+                  <input type="password" id="password" name="password" placeholder="Enter Password" (change)="setpassword($event)" required/>
+                  <a href="#">forgot password?</a><br/><br /><br />
+                  <button type="submit" id="login">Sign In </button>
+                  <p>Are you new? create an account?</p>
+                  </div>
+                  </div>
+
+            </form>
+          </div>
+        </div>
+        <div class="right">
+          <div class="itemm">
+            <h1>Create Account!</h1>
+            <h3>SignUp if you still don't have an account</h3>
+            <button type="button" id="cfssb" routerLink="/home/signup">Sign Up </button>
+          </div>
+        </div>
+      </div>
+    </main>
+</div>

@@ -1,180 +1,299 @@
-img{
+img {
   width: 100vh;
   height: 100vh;
-  display:block;
+  display: block;
 }
 
-.full{
-  background-color:  rgb(79, 100, 128);
+.full {
+  background-color: rgb(79, 100, 128);
   display: flex;
   padding: 5%;
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
 }
 
-.left{
-  height: 100vh;
+.left {
+  height: 90vh;
   width: 50%;
   background-color: white;
   box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  border-radius: 20px 0 0 20px;
 }
 
-.left .item{
-  margin: 80px 50px 80px 50px;
+.left .item {
+  margin: 60px 40px;
+  height: calc(100% - 120px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
-.left .hero{
+.left .hero {
   color: rgb(79, 100, 128);
   text-align: center;
+  margin-bottom: 30px;
 }
 
-h5{
+.left .hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.left .hero h4 {
+  font-size: 1.2rem;
+  color: #666;
+  font-weight: normal;
+}
+
+h5 {
   margin-top: 5px;
 }
 
-form{
-  align-items: center;
-  border: 2px solid rgb(79, 100, 128);
+form {
+  width: 100%;
 }
 
-form a{
+form a {
   float: right;
-  margin-right: 20px;
+  margin-right: 10px;
   text-decoration: none;
+  font-size: 14px;
+  color: rgb(79, 100, 128);
+  transition: color 0.3s ease;
 }
 
-form p{
-  text-align: center;
+form a:hover {
+  color: #4a5f7c;
+  text-decoration: underline;
 }
-.items{
+
+form p {
+  text-align: center;
+  margin-top: 20px;
+  color: #666;
+}
+
+.items {
   display: block;
-  align-items: center;
-  justify-content: center;
   padding: 10px;
 }
 
-input{
+.content {
+  width: 100%;
+}
+
+input {
   display: block;
-  background-color: #8888883c;
+  background-color: #f5f7fa;
   height: 50px;
-  width: 95%;
+  width: 100%;
   border-radius: 25px;
-  border: 1px solid transparent;
-  padding-left: 10px;
-
+  border: 2px solid transparent;
+  padding: 0 20px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  margin-top: 5px;
 }
 
-input:hover{
-  border: 1px solid rgb(79, 100, 128);
+input:focus {
+  outline: none;
+  border-color: rgb(79, 100, 128);
+  background-color: white;
+  box-shadow: 0 0 0 3px rgba(79, 100, 128, 0.1);
 }
 
-form label,form a,form p{
+input:hover {
+  border: 2px solid rgb(79, 100, 128);
+  background-color: white;
+}
+
+form label {
   margin-left: 20px;
   color: rgb(79, 100, 128);
+  font-weight: 600;
+  font-size: 14px;
 }
 
-form button{
+form button {
   height: 50px;
-  width: 80%;
-  margin: auto;
+  width: 100%;
+  max-width: 300px;
+  margin: 20px auto 10px auto;
   display: block;
-  border-radius: 20px;
+  border-radius: 25px;
   border: none;
   background-color: rgb(79, 100, 128);
   color: white;
-  font-size: 1.3rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
 }
 
-.right{
-  height: 100vh;
+form button:hover {
+  background-color: #4a5f7c;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.right {
+  height: 90vh;
   width: 50%;
-  background-color: rgb(79, 100, 128);
-  /* border: 2px solid white ; */
+  background: linear-gradient(135deg, rgb(79, 100, 128) 0%, #4a5f7c 100%);
   box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  border-radius: 0 20px 20px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
-.itemm{
-  height: 100vh;
-  display: block;
-  margin: 0 150px;
-  align-content: center;
+.itemm {
+  padding: 40px;
+  text-align: center;
+  width: 100%;
+  max-width: 400px;
 }
 
-.itemm h1{
+.itemm h1 {
   color: white;
-  font-size: 80px;
-  margin: 0;
+  font-size: 3rem;
+  margin: 0 0 15px 0;
+  line-height: 1.1;
 }
 
-.itemm h3{
-  color: white;
+.itemm h3 {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.2rem;
+  font-weight: normal;
+  margin-bottom: 40px;
+  line-height: 1.5;
 }
 
-.itemm .login{
+#cfssb {
   height: 50px;
-  width: 30%;
-  border-radius: 20px;
-  border: none;
+  width: 200px;
+  border-radius: 25px;
+  border: 2px solid white;
+  background-color: transparent;
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 0 30px;
+}
+
+#cfssb:hover {
   background-color: white;
   color: rgb(79, 100, 128);
-  font-size: 1.3rem;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
 }
 
-@media screen and (min-width: 320px) and (max-width: 426px){
-  .full{
+@media screen and (max-width: 1024px) and (min-width: 749px) {
+  .full {
+    padding: 3%;
+  }
+  
+  .left .item {
+    margin: 40px 30px;
+  }
+  
+  .left .hero h1 {
+    font-size: 2.2rem;
+  }
+  
+  .itemm h1 {
+    font-size: 2.5rem;
+  }
+  
+  .itemm {
+    padding: 30px;
+  }
+  
+  input {
+    height: 45px;
+  }
+  
+  form button,
+  #cfssb {
+    height: 45px;
+  }
+}
+ 
+@media screen and (max-width: 749px){
+  .full {
     flex-direction: column;
-
+    padding: 20px;
+    min-height: auto;
   }
-
-  .left{
-    height: 87vh;
+  
+  .left, .right {
+    width: 100%;
+    min-height: auto;
+    border-radius: 20px;
+    margin-bottom: 20px;
+  }
+  
+  .left {
+    border-radius: 20px;
+  }
+  
+  .right {
+    border-radius: 20px;
+  }
+  
+  .left .item {
+    margin: 40px 30px;
+  }
+  
+  .left .hero h1 {
+    font-size: 2rem;
+  }
+  
+  .left .hero h4 {
+    font-size: 1.1rem;
+  }
+  
+  .itemm h1 {
+    font-size: 2.2rem;
+  }
+  
+  .itemm h3 {
+    font-size: 1.1rem;
+  }
+  
+  input {
+    height: 45px;
     width: 100%;
   }
-
-  .right{
-    width: 100%;
+  
+  form button {
+    max-width: 250px;
   }
-
-  .left .item{
-    margin: 10px;
-  }
-
-  .itemm{
-    margin: 0 30px;
-  }
-
-  .itemm h1{
-    font-size: 50px;
-  }
-
-  .itemm .login{
-    width: 50%;
+  
+  #cfssb {
+    width: 180px;
   }
 }
 
-@media screen and (min-width: 768px) and (max-width: 1025px){
-  .left{
-    width: 50%;
+/* Animation for better UX */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
   }
-
-  .right{
-    width: 50%;
-  }
-
-
-  .left .item{
-    margin: 50px 20px;
-  }
-
-
-  .itemm{
-    margin: 0 30px;
-  }
-
-  .itemm h1{
-    font-size: 60px;
-  }
-
-  .itemm .login{
-    width: 50%;
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }
 
+.left, .right {
+  animation: fadeIn 0.6s ease-out;
+}
+
+.right {
+  animation-delay: 0.2s;
+}
